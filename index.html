@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Pillbox — Medication Tracker</title>
+<meta name="description" content="A private, local-first medication tracker for iPhone. No backend. No analytics. No data sale.">
+<style>
+  :root { color-scheme: light dark; --accent: #3c61b4; --bg: #faf7f2; --card: #ffffff; --text: #1a1813; --sub: #6b6358; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14110d; --card: #1f1c17; --text: #f5f1e9; --sub: #b9b1a3; --accent: #71a0e2; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif; background:var(--bg); color:var(--text); }
+  .wrap { max-width:760px; margin:0 auto; padding:64px 28px; }
+  header { text-align:center; margin-bottom:48px; }
+  h1 { font-size:48px; margin:0 0 8px; letter-spacing:-1.5px; }
+  .tag { color:var(--sub); font-size:18px; }
+  .icon { font-size:64px; margin-bottom:16px; }
+  .pillbox-mark { width:88px;height:88px;margin:0 auto 8px;display:block;border-radius:22px;background:linear-gradient(135deg,var(--accent),#7fb3ff);box-shadow:0 12px 30px rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center;color:white;font-size:42px;font-weight:600;}
+  section { background:var(--card); border-radius:18px; padding:24px 28px; margin-bottom:18px; box-shadow:0 1px 3px rgba(0,0,0,.04); }
+  h2 { margin:0 0 12px; font-size:22px; }
+  ul { margin:0; padding-left:18px; }
+  li { margin:6px 0; }
+  .pricing { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:16px; }
+  .tier { background:rgba(0,0,0,.04); padding:18px; border-radius:14px; }
+  @media (prefers-color-scheme: dark) { .tier { background: rgba(255,255,255,.04); } }
+  .tier h3 { margin:0 0 6px; font-size:18px; }
+  .tier .price { font-size:28px; font-weight:700; margin:6px 0; }
+  .tier .trial { color:var(--sub); font-size:13px; }
+  a.btn { display:inline-block; background:var(--accent); color:white; padding:12px 22px; border-radius:30px; text-decoration:none; font-weight:600; }
+  footer { color:var(--sub); font-size:13px; text-align:center; margin-top:32px; }
+  footer a { color:var(--sub); margin:0 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="pillbox-mark">℞</div>
+    <h1>Pillbox</h1>
+    <div class="tag">Medication tracker & reminders, built for privacy.</div>
+  </header>
+
+  <section>
+    <h2>The pitch</h2>
+    <p>Scan a US prescription bottle. Vision OCR runs on your iPhone. The drug name and dose drop into a form you review before saving. Reminders fire as time-sensitive notifications. Tap "Taken" right from the lock screen.</p>
+    <p>Every record stays on your device with file-level encryption. There is no cloud account, no analytics SDK, no advertising SDK, and no backend we operate. Your prescription data has nowhere to go.</p>
+  </section>
+
+  <section>
+    <h2>Pricing</h2>
+    <div class="pricing">
+      <div class="tier">
+        <h3>Pillbox Pro</h3>
+        <div class="price">$4.99 / month</div>
+        <div>or $39.99 / year</div>
+        <div class="trial">7-day free trial</div>
+      </div>
+      <div class="tier">
+        <h3>Pillbox Pro+</h3>
+        <div class="price">$9.99 / month</div>
+        <div>or $69.99 / year</div>
+        <div class="trial">14-day free trial</div>
+      </div>
+    </div>
+    <p style="margin-top:14px;color:var(--sub);font-size:13px;">Subscriptions auto-renew unless turned off in Settings → Apple ID → Subscriptions at least 24 hours before the period ends. Your free trial converts to the paid plan unless canceled.</p>
+  </section>
+
+  <section>
+    <h2>What's in each tier</h2>
+    <p><strong>Free:</strong> up to 3 medications, daily and every-N-hours schedules, 7-day history, severe interaction warnings.</p>
+    <p><strong>Pro</strong> adds: unlimited medications · monthly PDF report · all schedule types · supplements · refill prediction · App Lock · all interaction tiers.</p>
+    <p><strong>Pro+</strong> adds: multiple profiles · caregiver mode · cycle schedules · Apple Health write · Live Activity · large-print theme.</p>
+  </section>
+
+  <section>
+    <h2>Not a medical device</h2>
+    <p>Pillbox does not diagnose, treat, cure, or guarantee anything. Notifications are best-effort and depend on iOS, Focus modes, and device state. For life-critical medications, please use your hospital's preferred system. Drug interaction information is a non-exhaustive cross-check — always consult your pharmacist or prescriber.</p>
+  </section>
+
+  <footer>
+    <a href="privacy.html">Privacy</a> ·
+    <a href="eula.html">EULA</a> ·
+    <a href="support.html">Support</a>
+    <div style="margin-top:8px;">© 2026 Atrium · <a href="mailto:jasperabundant@gmail.com">jasperabundant@gmail.com</a></div>
+  </footer>
+</div>
+</body>
+</html>

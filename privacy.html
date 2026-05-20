@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Pillbox · Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --bg:#faf7f2; --card:#fff; --text:#1a1813; --sub:#6b6358; --accent:#3c61b4; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14110d; --card:#1f1c17; --text:#f5f1e9; --sub:#b9b1a3; --accent:#71a0e2; } }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,sans-serif; background:var(--bg); color:var(--text); }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 28px; }
+  h1 { font-size:34px; margin:0 0 6px; }
+  h2 { margin-top:28px; font-size:20px; }
+  p, li { line-height:1.55; }
+  .meta { color:var(--sub); font-size:14px; margin-bottom:24px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Privacy Policy</h1>
+  <div class="meta">Effective 2026-05-20 · Pillbox v1.0 · Atrium · jasperabundant@gmail.com</div>
+
+  <h2>1. Summary in one paragraph</h2>
+  <p>Pillbox runs entirely on your iPhone. Every medication, dose log, history record, drug interaction warning, and PDF report is created on the device and stored there. We do not operate any server, analytics service, or advertising SDK. We have no infrastructure that can receive your data and no way to identify you.</p>
+
+  <h2>2. What we do not collect</h2>
+  <ul>
+    <li>We do not collect your name, email, phone number, IP address, advertising identifier, or any identifier of any kind.</li>
+    <li>We do not collect usage telemetry — there is no analytics SDK, no crash reporter, no A/B-testing service in the binary.</li>
+    <li>We do not collect the contents of your prescriptions, dosages, schedules, dose logs, or any other medication-related data. None of it leaves the device.</li>
+    <li>We do not track you across apps or websites.</li>
+    <li>We do not sell, rent, lease, or share any data with anyone, including health-data brokers.</li>
+  </ul>
+
+  <h2>3. What stays on your device</h2>
+  <ul>
+    <li>Medication records (name, dosage, schedule, prescriber, pharmacy, refills, notes).</li>
+    <li>Dose log entries (timestamps, status, skipped reasons).</li>
+    <li>Adherence statistics computed locally.</li>
+    <li>Photos you capture in the Scan-Label flow — they are passed to Apple's Vision framework on-device and then discarded unless you explicitly save the medication.</li>
+    <li>Subscription receipts, validated via Apple's StoreKit. Apple verifies the receipt; we receive no personally identifiable information.</li>
+  </ul>
+
+  <h2>4. Permissions Pillbox can request</h2>
+  <ul>
+    <li><strong>Camera</strong> — to scan a prescription bottle label. The image is processed by Vision on-device and never uploaded.</li>
+    <li><strong>Notifications</strong> — to deliver dose reminders. Reminders are scheduled locally.</li>
+    <li><strong>HealthKit (Pro+)</strong> — to optionally write dose events to Apple Health. Disabled by default; you control the toggle.</li>
+  </ul>
+
+  <h2>5. iCloud and family sharing</h2>
+  <p>Version 1.0 does not sync to iCloud. Version 1.1 will introduce optional CloudKit-Share-based family viewing, which uses Apple's end-to-end encrypted private database. We will still operate no server.</p>
+
+  <h2>6. Drug data</h2>
+  <p>The bundled drug dictionary and severe-interaction edge list are derived from US-government public-domain datasets (NLM RxNorm, DailyMed, openFDA NDC). They are baked into the app binary at build time and refreshed only via App Store updates. The app does not perform runtime fetches against any external drug database.</p>
+
+  <h2>7. Children's data</h2>
+  <p>Pillbox is rated 4+. We do not knowingly collect data from any user of any age. We also do not collect data from caregivers tracking medications for a child.</p>
+
+  <h2>8. Your rights</h2>
+  <p>Because we do not collect data, there is nothing for us to delete on our side. Within the app you can delete any medication or history record at any time. Uninstalling the app removes the entire dataset from the device.</p>
+
+  <h2>9. Changes</h2>
+  <p>If we ever change this policy in a material way, we will update the version on this page and ship a new App Store release. The Effective date above tells you when the current text took effect.</p>
+
+  <h2>10. Contact</h2>
+  <p>jasperabundant@gmail.com</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Pillbox · Support</title>
+<style>
+  :root { color-scheme: light dark; --bg:#faf7f2; --card:#fff; --text:#1a1813; --sub:#6b6358; --accent:#3c61b4; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14110d; --card:#1f1c17; --text:#f5f1e9; --sub:#b9b1a3; --accent:#71a0e2; } }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,sans-serif; background:var(--bg); color:var(--text); }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 28px; }
+  h1 { font-size:34px; margin:0 0 6px; }
+  h2 { margin-top:24px; font-size:20px; }
+  details { background:var(--card); border-radius:12px; padding:14px 16px; margin:10px 0; }
+  summary { font-weight:600; cursor:pointer; }
+  p, li { line-height:1.6; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Support</h1>
+  <p>Email <a href="mailto:jasperabundant@gmail.com">jasperabundant@gmail.com</a>. We reply within a couple of business days.</p>
+
+  <h2>Frequently asked questions</h2>
+
+  <details><summary>Where does my data live?</summary>
+  <p>On the iPhone you installed Pillbox on, in an encrypted SQLite database. We do not operate a server, so there is no second copy anywhere.</p></details>
+
+  <details><summary>Does the camera upload my prescription?</summary>
+  <p>No. The image is passed to Apple's Vision framework on-device, processed locally, and discarded unless you save the medication. We never see it.</p></details>
+
+  <details><summary>What if a notification didn't fire?</summary>
+  <p>Notifications depend on iOS settings, Focus modes, and device state. Open Settings → Notifications → Pillbox, make sure "Allow Notifications" and "Time Sensitive" are on. If you use a Focus, add Pillbox to its allowed list. Reconcile pending notifications from Pillbox → Settings → Reminders.</p></details>
+
+  <details><summary>How do I cancel my subscription?</summary>
+  <p>Settings → Apple ID → Subscriptions → Pillbox → Cancel Subscription. Cancellation takes effect at the end of the current period. You will not be charged again.</p></details>
+
+  <details><summary>Restore Purchases?</summary>
+  <p>Open Pillbox → Settings → Restore purchases. This re-syncs your purchase from your Apple ID. It is also available on any paywall screen.</p></details>
+
+  <details><summary>I scanned a bottle and Pillbox got something wrong.</summary>
+  <p>OCR is a convenience, not a guarantee. Every save flow asks you to confirm that the fields match the bottle in your hand. Edit anything that's wrong before saving. We never silently auto-fill a save.</p></details>
+
+  <details><summary>Are drug interaction warnings reliable?</summary>
+  <p>Warnings come from a bundled top-200 severe-interaction edge table derived from US-government public-domain data (DailyMed). It is not exhaustive. Always consult your pharmacist or prescriber.</p></details>
+
+  <details><summary>When is family sharing coming?</summary>
+  <p>Version 1.1. It will use Apple's end-to-end encrypted CloudKit Share. We will still operate no server.</p></details>
+
+  <details><summary>What about Apple Watch?</summary>
+  <p>Watch app lands in version 1.1.</p></details>
+
+  <details><summary>How do I delete everything?</summary>
+  <p>Uninstall Pillbox from your iPhone. That removes the entire local database.</p></details>
+
+  <details><summary>Is this a medical device?</summary>
+  <p>No. Pillbox does not diagnose, treat, cure, predict, or guarantee anything. Use your hospital's preferred system for life-critical medications.</p></details>
+</div>
+</body>
+</html>
